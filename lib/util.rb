@@ -1,0 +1,22 @@
+class Util 
+  def linha(largura)
+    puts "=" * largura
+  end
+
+  def texto_centralizado(texto, largura)
+    puts texto.center(largura)
+  end
+
+  def gerar_titulo(texto)
+    largura = 10.consolewipsize[1]
+    linha(largura)
+    texto_centralizado(texto, largura)
+    linha(largura)
+  end
+
+  def limpar_tela
+    system("clear") || system("cls")
+  end
+
+end
+
